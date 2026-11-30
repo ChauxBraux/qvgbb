@@ -1,6 +1,6 @@
 {
   "source": "GameChanger public league pages",
-  "fetchedAt": "2026-11-17T11:23:03.696Z",
+  "fetchedAt": "2026-11-30T23:13:52.042Z",
   "leagues": [
     {
       "key": "jv",
@@ -49,46 +49,6 @@
           "start": "2026-11-19T00:00:00.000Z",
           "home": "Sparks",
           "away": "Fire",
-          "location": "RIZE Sports - Court 6",
-          "homeScore": null,
-          "awayScore": null,
-          "final": false
-        },
-        {
-          "id": "06c5103a-a7c8-4dba-97f8-1df532354ebd",
-          "start": "2026-12-02T23:00:00.000Z",
-          "home": "Fire",
-          "away": "Aces",
-          "location": "RIZE Sports - Court 33",
-          "homeScore": null,
-          "awayScore": null,
-          "final": false
-        },
-        {
-          "id": "4f6368e0-7234-422c-b141-4eceda6b0dd3",
-          "start": "2026-12-02T23:00:00.000Z",
-          "home": "Sparks",
-          "away": "Wings",
-          "location": "RIZE Sports - Court 6",
-          "homeScore": null,
-          "awayScore": null,
-          "final": false
-        },
-        {
-          "id": "8acaedc8-3cb4-425a-a7ad-7e3e4579aac5",
-          "start": "2026-12-03T00:00:00.000Z",
-          "home": "Wings",
-          "away": "Fire",
-          "location": "RIZE Sports - Court 33",
-          "homeScore": null,
-          "awayScore": null,
-          "final": false
-        },
-        {
-          "id": "aa19f2f2-384e-4669-ab24-9d6c8610b32c",
-          "start": "2026-12-03T00:00:00.000Z",
-          "home": "Aces",
-          "away": "Sparks",
           "location": "RIZE Sports - Court 6",
           "homeScore": null,
           "awayScore": null,
