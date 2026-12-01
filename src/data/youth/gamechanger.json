@@ -1,6 +1,6 @@
 {
   "source": "GameChanger public league pages",
-  "fetchedAt": "2026-11-30T23:13:52.042Z",
+  "fetchedAt": "2026-12-01T11:35:45.592Z",
   "leagues": [
     {
       "key": "jv",
@@ -605,55 +605,55 @@
       ],
       "standings": [
         {
-          "team": "Sky",
+          "team": "Lynx",
           "w": 1,
           "l": 0,
           "t": 0,
           "pct": 1,
-          "home": "0-0",
-          "away": "1-0",
-          "pf": 29,
-          "pa": 20,
+          "home": "1-0",
+          "away": "0-0",
+          "pf": 30,
+          "pa": 18,
           "streak": "W1",
           "gb": ""
         },
         {
           "team": "Storm",
-          "w": 1,
+          "w": 2,
           "l": 1,
           "t": 0,
-          "pct": 0.5,
+          "pct": 0.6666666666666666,
           "home": "0-1",
-          "away": "1-0",
-          "pf": 38,
-          "pa": 44,
-          "streak": "W1",
-          "gb": "0.5"
+          "away": "2-0",
+          "pf": 63,
+          "pa": 50,
+          "streak": "W2",
+          "gb": ""
         },
         {
-          "team": "Lynx",
-          "w": 0,
-          "l": 0,
+          "team": "Sky",
+          "w": 1,
+          "l": 2,
           "t": 0,
-          "pct": 0,
-          "home": "0-0",
-          "away": "0-0",
-          "pf": 0,
-          "pa": 0,
-          "streak": "",
-          "gb": "0.5"
+          "pct": 0.3333333333333333,
+          "home": "0-1",
+          "away": "1-1",
+          "pf": 59,
+          "pa": 63,
+          "streak": "L2",
+          "gb": "1"
         },
         {
           "team": "Valkyries",
-          "w": 0,
-          "l": 1,
+          "w": 1,
+          "l": 2,
           "t": 0,
-          "pct": 0,
-          "home": "0-1",
-          "away": "0-0",
-          "pf": 15,
-          "pa": 18,
-          "streak": "L1",
+          "pct": 0.3333333333333333,
+          "home": "0-2",
+          "away": "1-0",
+          "pf": 34,
+          "pa": 55,
+          "streak": "W1",
           "gb": "1"
         }
       ]
