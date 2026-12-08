@@ -1,6 +1,6 @@
 {
   "source": "GameChanger public league pages",
-  "fetchedAt": "2026-12-01T15:27:01.596Z",
+  "fetchedAt": "2026-12-08T08:03:30.623Z",
   "leagues": [
     {
       "key": "jv",
@@ -605,56 +605,56 @@
       ],
       "standings": [
         {
-          "team": "Lynx",
-          "w": 2,
-          "l": 0,
+          "team": "Sky",
+          "w": 4,
+          "l": 2,
           "t": 0,
-          "pct": 1,
-          "home": "1-0",
-          "away": "1-0",
-          "pf": 56,
-          "pa": 42,
+          "pct": 0.6666666666666666,
+          "home": "2-1",
+          "away": "2-1",
+          "pf": 142,
+          "pa": 121,
           "streak": "W2",
           "gb": ""
         },
         {
           "team": "Storm",
-          "w": 2,
-          "l": 2,
+          "w": 3,
+          "l": 3,
           "t": 0,
           "pct": 0.5,
-          "home": "0-2",
-          "away": "2-0",
-          "pf": 87,
-          "pa": 76,
+          "home": "0-3",
+          "away": "3-0",
+          "pf": 125,
+          "pa": 115,
           "streak": "L1",
           "gb": "1"
         },
         {
-          "team": "Sky",
-          "w": 1,
+          "team": "Lynx",
+          "w": 2,
           "l": 2,
           "t": 0,
-          "pct": 0.3333333333333333,
-          "home": "0-1",
+          "pct": 0.5,
+          "home": "1-1",
           "away": "1-1",
-          "pf": 59,
-          "pa": 63,
-          "streak": "L2",
-          "gb": "1.5"
+          "pf": 90,
+          "pa": 82,
+          "streak": "L1",
+          "gb": "1"
         },
         {
           "team": "Valkyries",
           "w": 1,
-          "l": 2,
+          "l": 3,
           "t": 0,
-          "pct": 0.3333333333333333,
+          "pct": 0.25,
           "home": "0-2",
-          "away": "1-0",
-          "pf": 34,
-          "pa": 55,
-          "streak": "W1",
-          "gb": "1.5"
+          "away": "1-1",
+          "pf": 44,
+          "pa": 83,
+          "streak": "L1",
+          "gb": "2"
         }
       ]
     }
