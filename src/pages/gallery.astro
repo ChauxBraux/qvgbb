@@ -4,6 +4,8 @@ import Layout from '../layouts/Layout.astro';
 // To populate this gallery, drop images into /public/images/gallery/
 // and reference them here. We'll wire it up to glob the folder later.
 const photos = [
+  // Portrait collage: show the whole image (no square crop) on a matching green tile.
+  { src: '/images/gallery/meet-the-team-night-2026.jpg', alt: 'Collage from Meet the Team Night: the QV Girls Basketball team in matching black shirts in the gym, surrounded by photos of supporters holding gift baskets and gift cards, with the message Thank you for your support!', caption: 'Meet the Team Night, 2026-2027 Season', fit: 'contain', bg: '#216c3b' },
   { src: '/images/gallery/graduation-2026.jpg', alt: 'Three QV Girls Basketball seniors in cap and gown at graduation, holding a Quaker Valley diploma at sunset', caption: 'Senior Graduation, Class of 2026' },
   { src: '/images/gallery/team-photo.jpg', alt: 'QV Girls Basketball official team photo in the Quaker Valley gym', caption: 'Official Team Photo, 2025-2026 Season' },
   { src: '/images/gallery/team-huddle.jpg', alt: 'QV Girls Basketball team in a huddle on the court during Senior Night', caption: 'Team Huddle, Senior Night' },
@@ -38,8 +40,8 @@ const photos = [
       <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
         {photos.map(p => (
           <figure class="group">
-            <div class="aspect-square bg-gray-100 overflow-hidden border-2 border-qvblack group-hover:border-qvgold transition-colors">
-              <img src={p.src} alt={p.alt} class="w-full h-full object-cover"/>
+            <div class="aspect-square bg-gray-100 overflow-hidden border-2 border-qvblack group-hover:border-qvgold transition-colors" style={p.bg ? `background-color: ${p.bg}` : undefined}>
+              <img src={p.src} alt={p.alt} class={`w-full h-full ${p.fit === 'contain' ? 'object-contain' : 'object-cover'}`}/>
             </div>
             {p.caption && <figcaption class="text-sm text-gray-600 mt-2 font-display uppercase tracking-wider text-xs">{p.caption}</figcaption>}
           </figure>
