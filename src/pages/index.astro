@@ -13,7 +13,22 @@ const news = (await getCollection('news', ({ data }) => !data.draft))
   <!-- Hero -->
   <section class="bg-qvblack text-white relative overflow-hidden">
     <div class="absolute inset-0">
-      <img src="/images/hero-team.jpg" alt="" class="w-full h-full object-cover object-top opacity-30" />
+      <picture class="block w-full h-full">
+        <source
+          type="image/webp"
+          srcset="/images/hero-team-960.webp 960w, /images/hero-team-1600.webp 1600w, /images/hero-team-2400.webp 2400w"
+          sizes="100vw"
+        />
+        <img
+          src="/images/hero-team.jpg"
+          alt=""
+          width="1600"
+          height="1280"
+          fetchpriority="high"
+          decoding="async"
+          class="w-full h-full object-cover object-[50%_35%] opacity-30"
+        />
+      </picture>
     </div>
     <div class="container-narrow relative py-20 md:py-28">
       <p class="text-qvgold font-display uppercase tracking-[0.3em] text-sm mb-4">Quaker Valley</p>
