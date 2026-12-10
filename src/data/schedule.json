@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-11-28",
+    "opponent": "West Allegheny",
+    "location": "QV High School",
+    "time": "12:00 PM",
+    "homeAway": "home",
+    "note": "Scrimmage"
+  },
+  {
     "date": "2026-12-01",
     "opponent": "Seneca Valley",
     "location": "QV High School",
@@ -12,21 +20,24 @@
     "opponent": "Rochester",
     "location": "Lincoln Park",
     "time": "2:00 PM",
-    "homeAway": "away"
+    "homeAway": "away",
+    "result": "W 50-31"
   },
   {
     "date": "2026-12-06",
     "opponent": "Lincoln Park",
     "location": "Lincoln Park",
     "time": "1:30 PM",
-    "homeAway": "away"
+    "homeAway": "away",
+    "result": "L 8-65"
   },
   {
     "date": "2026-12-07",
     "opponent": "Riverside",
     "location": "Riverside High School",
     "time": "7:30 PM",
-    "homeAway": "away"
+    "homeAway": "away",
+    "result": "L 24-58"
   },
   {
     "date": "2026-12-10",
@@ -109,7 +120,7 @@
     "date": "2027-01-25",
     "opponent": "Propel Braddock Hills",
     "location": "QV High School",
-    "time": "7:30 PM",
+    "time": "6:30 PM",
     "homeAway": "home"
   },
   {
@@ -117,6 +128,13 @@
     "opponent": "Keystone Oaks",
     "location": "Keystone Oaks High School",
     "time": "6:00 PM",
+    "homeAway": "away"
+  },
+  {
+    "date": "2027-01-30",
+    "opponent": "Freedom Area",
+    "location": "Sewickley Academy Events Center",
+    "time": "10:00 AM",
     "homeAway": "away"
   },
   {
