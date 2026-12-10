@@ -1,6 +1,6 @@
 {
   "source": "GameChanger public league pages",
-  "fetchedAt": "2026-12-08T08:03:30.623Z",
+  "fetchedAt": "2026-12-10T17:31:57.453Z",
   "leagues": [
     {
       "key": "jv",
@@ -257,16 +257,16 @@
       ],
       "standings": [
         {
-          "team": "Aces",
-          "w": 0,
+          "team": "Wings",
+          "w": 2,
           "l": 0,
           "t": 0,
-          "pct": 0,
-          "home": "0-0",
-          "away": "0-0",
-          "pf": 0,
-          "pa": 0,
-          "streak": "",
+          "pct": 1,
+          "home": "1-0",
+          "away": "1-0",
+          "pf": 26,
+          "pa": 19,
+          "streak": "W2",
           "gb": ""
         },
         {
@@ -280,33 +280,33 @@
           "pf": 0,
           "pa": 0,
           "streak": "",
-          "gb": ""
+          "gb": "1"
+        },
+        {
+          "team": "Aces",
+          "w": 0,
+          "l": 1,
+          "t": 0,
+          "pct": 0,
+          "home": "0-1",
+          "away": "0-0",
+          "pf": 8,
+          "pa": 14,
+          "streak": "L1",
+          "gb": "1.5"
         },
         {
           "team": "Sparks",
           "w": 0,
-          "l": 0,
+          "l": 1,
           "t": 0,
           "pct": 0,
           "home": "0-0",
-          "away": "0-0",
-          "pf": 0,
-          "pa": 0,
-          "streak": "",
-          "gb": ""
-        },
-        {
-          "team": "Wings",
-          "w": 0,
-          "l": 0,
-          "t": 0,
-          "pct": 0,
-          "home": "0-0",
-          "away": "0-0",
-          "pf": 0,
-          "pa": 0,
-          "streak": "",
-          "gb": ""
+          "away": "0-1",
+          "pf": 11,
+          "pa": 12,
+          "streak": "L1",
+          "gb": "1.5"
         }
       ]
     },
